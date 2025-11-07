@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #36d1dc, #5b86e5);
+    }
+
+    .myform {
+      width: 420px;
+      background-color: #fff;
+      margin: 80px auto;
+      border-radius: 12px;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+    }
+
+    form {
+      padding: 30px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #444;
+    }
+
+    label {
+      display: block;
+      font-size: 15px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select {
+      width: 100%;
+      height: 38px;
+      padding: 6px 12px;
+      margin-bottom: 18px;
+      background-color: #f1f1f1;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: #5b86e5;
+      box-shadow: 0 0 6px rgba(91, 134, 229, 0.4);
+      background: #fff;
+    }
+
+    /* Gender radio inline */
+    .gender-group {
+      margin-bottom: 18px;
+    }
+    .gender-group label {
+      display: inline-block;
+      font-weight: normal;
+      margin-right: 15px;
+    }
+    .gender-group input {
+      margin-right: 6px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: linear-gradient(135deg, #36d1dc, #5b86e5);
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #2ec3c9, #4a6dd8);
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="myform">
+    <form>
+      <h2>Registration Form</h2>
+
+      <label>Name</label>
+      <input type="text" placeholder="Enter Your Name">
+
+      <label>Email</label>
+      <input type="email" placeholder="Enter Your Email">
+
+      <label>Password</label>
+      <input type="password" placeholder="Enter Your Password">
+
+      <label>Gender</label>
+      <div class="gender-group">
+        <input type="radio" name="gender" id="male">
+        <label for="male">Male</label>
+
+        <input type="radio" name="gender" id="female">
+        <label for="female">Female</label>
+      </div>
+
+      <label>City</label>
+      <select>
+        <option>Karachi</option>
+        <option>Lahore</option>
+        <option>Islamabad</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>

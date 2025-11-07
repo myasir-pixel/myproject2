@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My form</title>
+</head>
+<style>
+    *{
+        margin: 0px;
+        padding: 0px;
+    }
+    body{
+     font-family: Arial, sans-serif;
+      background-color: rgb(116, 188, 230);
+    }
+    .mydiv{
+        width: 450px;
+        height: 500px;
+        background-color: white;
+        margin: auto;
+        margin-top: 100px;
+        border-radius: 10px;
+    }
+
+    form{
+        padding: 30px;
+    }
+    label{
+        font-family: sans-serif;
+        margin-top: 20px;
+        font-size: 16px;
+        font-weight: bold;
+    }
+    h2{
+        text-align: center;
+    }
+    input{
+        width: 80%;
+        height: 20px;
+        padding: 6px 12px;
+        margin-left: 20px;
+        border-radius: 6px;
+        margin-top: 5px;
+        border: 1px solid  #e4e0e0;
+        background-color: #f1f1f1;
+        
+    }
+select {
+    width: 85%;
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #949796;
+    background-color: #f1f1f1;
+    border-radius: 8px;
+    margin-left: 15px;
+}
+
+.gener {
+  margin-top: 5px;
+  margin-left: 20px;
+}
+
+.gener input {
+  margin-right: 6px;
+}
+
+.gener label {
+  margin-right: 20px;
+  font-weight: normal;
+}
+
+button{
+    margin-top: 10px;
+    width: 100%;
+    height: 30px;
+    padding: 6px 12px;
+    background-color:  #36d1dc;
+    border: 1px solid rgb(92, 94, 95);
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+}
+#label1{
+    margin-top: 20px;
+}
+</style>
+<body>
+    
+    <div class="mydiv">
+        
+        <form>
+              <h2>Registration form</h2>
+              <br><br>
+             <label for="" id="lable1">Name</label>
+             <br>
+             <input type="text" placeholder="Enter Your Name">
+             <br><br>
+
+             <label for="">Email</label>
+             <br>
+             <input type="text" placeholder="Enter Your Name">
+              <br><br>
+
+             <label for="">Password</label>
+             <br>
+             <input type="text" placeholder="Enter Your Name">
+              <br><br>
+
+            <label for="">City</label>
+            <br><br>
+            <select >
+                <option value="">Karachi</option>
+                <option value="">Islamabad</option>
+                <option value="">Lahore</option>
+                <option value="">Haydrabad</option>
+            </select>
+            <br><br>
+            <label for=""></label>
+             <button>Submit</button>
+
+        </form>
+    </div>
+</body>
+</html>
